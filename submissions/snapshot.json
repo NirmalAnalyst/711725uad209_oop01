@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:53:20Z",
+  "generated_at": "2026-12-17T08:54:35Z",
   "installation_id": "2822c657-df1f-4adb-96f4-f231f90f0dd8",
   "integrity_flags": [],
-  "log_head_hash": "fa75651474dc64d12b969c479c79c674ad52d0f6351141ae0767c4f0b3cdce54",
-  "log_head_seq": 102,
-  "previous_commit": "1d01ec31d0bc86926f4937f715f3782d5dfe59e6",
-  "previous_snapshot_hash": "e2030f4c4acbdacfb41b6bdd645569dbd59d2063fe126150c7797692adec7fe3",
+  "log_head_hash": "4662730ba61975e0908912873d3663199c5423acffecf1407e15074ecabd8274",
+  "log_head_seq": 103,
+  "previous_commit": "88c510e4fc561c9147b290b5dac577b91ce84774",
+  "previous_snapshot_hash": "bfd6ca478c5039c6dddff4757e52ae007a146bf3b3ed58bee29f281f664e25d4",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "ff356967-49e3-4dbf-8c13-10deb7040143",
+  "snapshot_id": "01fc22a1-0e64-408d-b49a-eeff6808ecdb",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -635,9 +635,12 @@
           },
           {
             "activity_id": "m5-linked-list",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m5-match-dunders",
@@ -703,7 +706,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 11,
+        "activities_passed": 12,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m5-dunder-methods"
@@ -819,7 +822,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 391
+    "xp_total": 397
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -838,6 +841,7 @@
     "work/m4-polymorphism-abstraction/m4-shapes.py",
     "work/m5-dunder-methods/m5-countdown.py",
     "work/m5-dunder-methods/m5-fix-hash.py",
+    "work/m5-dunder-methods/m5-linked-list.py",
     "work/m5-dunder-methods/m5-playlist.py",
     "work/m5-dunder-methods/m5-vector.py"
   ]
